@@ -1,0 +1,30 @@
+.selected-account {
+  background: $white;
+  box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.08);
+  border-radius: 15px;
+  margin-left: -2px;
+  margin-right: -2px;
+}
+
+.select-reason {
+  .dropdown-toggle {
+    color: $primary !important;
+    background: $alice-blue;
+    border: 1px solid $lightBlue;
+    border-radius: 7px;
+    padding: 12px 17px;
+    height: 100%;
+  }
+
+  .dropdown-menu {
+    border-radius: 8px;
+    background-color: $white;
+  }
+}
+
+.select-service {
+  background: $ghost-white;
+  border-radius: 7px;
+  padding: 12px 16px;
+  margin-top: 10px;
+}

@@ -1,0 +1,87 @@
+.react-slider-wraper {
+  position: relative;
+  &.type {
+    &-percentage {
+      .rc-slider-mark-text {
+        &::after {
+          content: "%";
+        }
+      }
+    }
+    &-dollar {
+      .rc-slider-mark-text {
+        &::before {
+          content: "$";
+        }
+      }
+    }
+  }
+  .rener-value {
+    position: absolute;
+    top: 100%;
+    font-size: 12px;
+    margin-top: 10px;
+    .value {
+      font-family: SF Pro Text;
+      margin-top: -2px;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+}
+
+.rc-slider {
+  font-family: SF Pro Text;
+  max-width: 335px;
+  width: calc(100vw - 60px);
+  margin-left: auto;
+  margin-right: auto;
+  .rc-slider-rail {
+    height: 12px;
+    border-radius: 0;
+    background-color: $ghost-white;
+  }
+  .rc-slider-track {
+    height: 12px;
+    background-color: $primary;
+    border-radius: 0;
+  }
+  .rc-slider-dot {
+    width: 0;
+    height: 0;
+  }
+  .rc-slider-dot-active {
+    border: none;
+  }
+  .rc-slider-handle {
+    width: 14px;
+    height: 24px;
+    margin-top: -8px;
+    border-radius: 0;
+    border: solid 2px $primary;
+    background-color: $primary;
+    color: $primary;
+  }
+  .rc-slider-mark-text {
+    font-family: SF Pro Text;
+    transform: translateX(-50%);
+    left: 0%;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 18px;
+    color: $primary-text-color;
+    // &::before {
+    //   content: "$";
+    // }
+    // &::after {
+    //   content: "%";
+    // }
+    &:nth-child(odd) {
+      top: -40px;
+    }
+    &:nth-child(even) {
+      top: -40px;
+    }
+  }
+}

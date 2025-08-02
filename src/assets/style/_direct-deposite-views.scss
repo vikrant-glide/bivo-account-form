@@ -1,0 +1,256 @@
+.direct-deposite-screen {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+
+  &.main-view {
+    max-width: 806px;
+
+    @media (max-width: $break-xxl) {
+      max-width: 730px;
+    }
+
+    @media (max-width: $break-xl) {
+      max-width: 658px;
+    }
+
+    @media (max-width: $break-l) {
+      max-width: 480px;
+    }
+
+    .card-row {
+      .col-md-6 {
+        @media (min-width: $md) and (max-width: $break-l) {
+          flex: 0 0 100%;
+          max-width: 100%;
+        }
+
+        .authDirectDeposite & {
+          @media (min-width: $md) and (max-width: $break-xl) {
+            flex: 0 0 100%;
+            max-width: 100%;
+          }
+        }
+      }
+    }
+
+    .acc-number-row {
+      [class*="col-"] {
+        @media (min-width: $break-l) {
+          flex: 0 0 50%;
+          max-width: 50%;
+        }
+      }
+    }
+  }
+
+  .theme-card {
+    padding: 36px 30px 50px;
+
+    @media (max-width: $md) {
+      padding: 0;
+    }
+
+    .authDirectDeposite & {
+      box-shadow: none;
+      padding: 0;
+    }
+  }
+
+  &.form-view {
+    max-width: 420px;
+    position: relative;
+
+    .btn {
+      max-width: 100%;
+    }
+  }
+}
+
+.direct-deposite-welcome-view {
+  &.success {
+    .description {
+      margin-bottom: 40px;
+    }
+  }
+
+  &.optional {
+    .acc-number-row {
+      [class*="col-"] {
+        @media (max-width: $break-xl) {
+          flex: 0 0 100%;
+          max-width: 100%;
+        }
+      }
+    }
+  }
+
+  .theme-card {
+    .optional-direct-deposite & {
+      padding: 0;
+      box-shadow: none;
+      background: transparent;
+    }
+  }
+
+  .welcome-content {
+    max-width: 658px;
+    margin-left: auto;
+    margin-right: auto;
+
+    .congrats-title {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 40px;
+
+      @media (max-width: $break-xl) {
+        font-size: 16px;
+      }
+
+      @media (max-width: $md) {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .accountInfo {
+    padding: 18px;
+
+    .title {
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .value {
+      font-size: 16px;
+    }
+  }
+
+  .description-wrapper {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 530px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media (max-width: $break-xl) {
+      max-width: 488px;
+    }
+
+    .d-title {
+      font-weight: 500;
+      font-size: 22px;
+      line-height: 30px;
+      margin-bottom: 16px;
+      max-width: 250px;
+
+      @media (max-width: $break-xl) {
+        font-size: 20px;
+        line-height: 28px;
+      }
+
+      @media (max-width: $md) {
+        font-size: 18px;
+        line-height: 25px;
+      }
+    }
+
+    .d-description {
+      @media (min-width: $md) {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .action-card {
+    padding: 19px 34px 21px 20px;
+    position: relative;
+
+    .PARAGRAPH_1SB_16 {
+      margin-bottom: 2px;
+    }
+
+    .PARAGRAPH_2R_12 {
+      margin-bottom: 0;
+    }
+
+    svg {
+      position: absolute;
+      right: 10px;
+      bottom: 14px;
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  // .card-view-wrapper {
+  //   max-width: 444px;
+  //   margin-left: auto;
+  //   margin-right: auto;
+  // }
+  .skip-button {
+    background: transparent;
+    border: 0;
+    padding: 0;
+    color: $dark-blue;
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+
+    @media (max-width: $xl) {
+      margin-top: 16px;
+    }
+  }
+}
+
+.RadioActiveInput {
+  margin-bottom: 16px;
+
+  // @media (max-width: $md) {
+  //   margin-bottom: 24px;
+  // }
+
+  &.isInput {
+    &.active {
+      position: relative;
+      border-radius: 0 0 10px 10px;
+      background: $ghost-white;
+      margin-bottom: 25px;
+
+      &::before {
+        content: "";
+        height: 9px;
+        border-radius: 10px 10px 0 0;
+        background-color: inherit;
+        position: absolute;
+        width: 100%;
+        left: 0;
+        bottom: 100%;
+        display: block;
+      }
+    }
+  }
+
+  .form-check {
+    margin-bottom: 0;
+
+    .form-check-label {
+      font-size: 16px;
+      line-height: 24px;
+      color: $primary-text-color;
+      margin-bottom: 0;
+    }
+  }
+
+  .inp-wrapper {
+    .form-group {
+      padding: 10px;
+    }
+
+    .form-control {
+      box-shadow: 0px 4px 4px rgba(#000, 0.04);
+      background: $white;
+    }
+  }
+}

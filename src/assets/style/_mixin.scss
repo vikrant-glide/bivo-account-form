@@ -1,0 +1,67 @@
+@mixin p-m-space($space, $breakpoint: "") {
+  $isImportant: "";
+  @if $breakpoint != "" {
+    $breakpoint: $breakpoint + "-";
+    $isImportant: "!important";
+  }
+  @if $space == auto {
+    .m-#{$breakpoint}#{$space} {
+      margin: $space #{$isImportant};
+    }
+    .ml-#{$breakpoint}#{$space},
+    .mx-#{$breakpoint}#{$space} {
+      margin-left: $space #{$isImportant};
+    }
+    .mr-#{$breakpoint}#{$space},
+    .mx-#{$breakpoint}#{$space} {
+      margin-right: $space #{$isImportant};
+    }
+    .mt-#{$breakpoint}#{$space},
+    .my-#{$breakpoint}#{$space} {
+      margin-top: $space #{$isImportant};
+    }
+    .mb-#{$breakpoint}#{$space},
+    .my-#{$breakpoint}#{$space} {
+      margin-bottom: $space #{$isImportant};
+    }
+  } @else {
+    .p-#{$breakpoint}#{$space} {
+      padding: #{$space}px #{$isImportant};
+    }
+    .pl-#{$breakpoint}#{$space},
+    .px-#{$breakpoint}#{$space} {
+      padding-left: #{$space}px #{$isImportant};
+    }
+    .pr-#{$breakpoint}#{$space},
+    .px-#{$breakpoint}#{$space} {
+      padding-right: #{$space}px #{$isImportant};
+    }
+    .pt-#{$breakpoint}#{$space},
+    .py-#{$breakpoint}#{$space} {
+      padding-top: #{$space}px #{$isImportant};
+    }
+    .pb-#{$breakpoint}#{$space},
+    .py-#{$breakpoint}#{$space} {
+      padding-bottom: #{$space}px #{$isImportant};
+    }
+    .m-#{$breakpoint}#{$space} {
+      margin: #{$space}px #{$isImportant};
+    }
+    .ml-#{$breakpoint}#{$space},
+    .mx-#{$breakpoint}#{$space} {
+      margin-left: #{$space}px #{$isImportant};
+    }
+    .mr-#{$breakpoint}#{$space},
+    .mx-#{$breakpoint}#{$space} {
+      margin-right: #{$space}px #{$isImportant};
+    }
+    .mt-#{$breakpoint}#{$space},
+    .my-#{$breakpoint}#{$space} {
+      margin-top: #{$space}px #{$isImportant};
+    }
+    .mb-#{$breakpoint}#{$space},
+    .my-#{$breakpoint}#{$space} {
+      margin-bottom: #{$space}px #{$isImportant};
+    }
+  }
+}

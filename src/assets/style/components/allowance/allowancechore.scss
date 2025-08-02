@@ -1,0 +1,38 @@
+.date-picker-allowance-chore {
+  .MuiFormControl-root {
+    width: calc(100% - 32px);
+  }
+}
+
+.approve-chore-listing {
+  margin-top: 22px;
+}
+
+.approve-chore-wrapper {
+  max-height: calc(100vh - 390px);
+  overflow-y: auto;
+  @media screen and (max-width: 767px) {
+    max-height: calc(100vh - 330px);
+  }
+}
+
+.allowance-chore-wrapper {
+  max-height: calc(100vh - 300px);
+  overflow-y: auto;
+  @media screen and (max-width: 767px) {
+    max-height: calc(100vh - 220px);
+  }
+}
+
+#scroll-chore-allowance::-webkit-scrollbar-track {
+  border-radius: 6px;
+}
+
+#scroll-chore-allowance::-webkit-scrollbar {
+  width: 3px;
+}
+
+#scroll-chore-allowance::-webkit-scrollbar-thumb {
+  border-radius: 8px;
+  background-color: #e7e7e7;
+}

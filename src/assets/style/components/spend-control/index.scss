@@ -1,0 +1,35 @@
+.list-user-group {
+  border: 1px solid #E3E5E9;
+  border-radius: 5px;
+  width: calc(50% - 20px);
+  height: 160px;
+  overflow: auto;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.user-group {
+  cursor: pointer;
+  border: 1px dashed #E3E5E9;
+  border-radius: 5px;
+  padding: 0 4px;
+}
+
+.move-icon-wrapper {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.move-icon {
+  display: flex;
+  justify-content: center;
+  border: 1px solid #E3E5E9;
+  border-radius: 50%;
+  width: 30px;
+  cursor: pointer;
+}

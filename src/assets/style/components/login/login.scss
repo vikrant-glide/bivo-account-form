@@ -1,0 +1,58 @@
+.login-container {
+  display: flex;
+
+  .left-layout {
+    width: 50%;
+    padding: 30px;
+    background: $ghost-white;
+  }
+
+  .login-form {
+    width: 50%;
+    padding: 100px 30px;
+
+    .fields-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      h6 {
+        margin: 60px 0px;
+      }
+
+      .login-options {
+        .btn {
+          width: 48%;
+          border-radius: 6px;
+
+          &.btn-secondary {
+            border: 1px solid $DNU_1;
+            background: $white;
+            color: $DNU_1;
+          }
+        }
+      }
+    }
+  }
+}
+
+.password-validation-wrapper {
+  .single-item {
+    display: flex;
+
+    .icon-pass {
+      height: 24px;
+    }
+  }
+
+  .correct-text {
+    color: #46D76F;
+    gap: 2px;
+    margin-left: -4px;
+  }
+
+  .error-text {
+    color: #595C5F;
+    gap: 8px;
+  }
+}

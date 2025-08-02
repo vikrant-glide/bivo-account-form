@@ -1,0 +1,20 @@
+.fund-me-term-condition {
+  @media (min-width: $sm) {
+    max-width: 336;
+  }
+  @media (max-width: $sm) {
+    // min-height: calc(100vh - 185px);
+    // min-height: calc(100vh - 285px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .check-text {
+    @media (max-width: $sm) {
+      text-align: center;
+      // max-width: 200px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+}

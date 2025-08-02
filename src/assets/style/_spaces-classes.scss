@@ -1,0 +1,75 @@
+// Example
+// $p-m-space-sizes: auto, "0", "2", "4", "6", "8", "10", "12", "14", "16", "18", "20", "22", "24",
+//   "26", "30", "32", "40", "50", "100";
+
+$p-m-space-sizes: "6", "7", "8", "9", "10", "11", "12", "14", "15", "16", "17", "18", "19", "20",
+  "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "32", "33", "34", "35", "36", "37",
+  "39", "40", "42", "43", "44", "45", "47", "48", "50", "51", "52", "53", "55", "55", "58", "60",
+  "61", "66", "69", "75", "76", "85", "90", "100", "150";
+
+@each $p-m-space-size in $p-m-space-sizes {
+  @include p-m-space($p-m-space-size);
+}
+
+@media (min-width: $break-s) {
+  @each $p-m-space-size in $p-m-space-sizes {
+    @include p-m-space($p-m-space-size, "break-s");
+  }
+}
+
+@media (min-width: $sm) {
+  @each $p-m-space-size in $p-m-space-sizes {
+    @include p-m-space($p-m-space-size, "sm");
+  }
+}
+
+@media (min-width: $md) {
+  @each $p-m-space-size in $p-m-space-sizes {
+    @include p-m-space($p-m-space-size, "md");
+  }
+}
+@media (min-width: $lg) {
+  @each $p-m-space-size in $p-m-space-sizes {
+    @include p-m-space($p-m-space-size, "lg");
+  }
+}
+@media (min-width: $xl) {
+  @each $p-m-space-size in $p-m-space-sizes {
+    @include p-m-space($p-m-space-size, "xl");
+  }
+}
+
+.max-base-with {
+  max-width: $baseSize;
+}
+
+.max-width-335 {
+  max-width: 335px;
+}
+.max-width-350 {
+  max-width: 350px;
+}
+.max-width-380 {
+  max-width: 380px;
+}
+
+.min-height-113 {
+  min-height: 113px;
+}
+@media (min-width: $sm) {
+  .max-width-sm-444 {
+    max-width: 444px;
+  }
+  .max-width-sm-335 {
+    max-width: 335px;
+  }
+  .max-width-sm-350 {
+    max-width: 350px;
+  }
+  .max-width-sm-380 {
+    max-width: 380px;
+  }
+  .min-height-sm-113 {
+    min-height: 113px;
+  }
+}

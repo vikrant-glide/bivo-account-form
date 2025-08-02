@@ -1,0 +1,128 @@
+.welcome-container{
+      .paper-white{
+        height: 10vh; 
+         //width: 100%;
+         background-color: $white;
+         border-radius: 5px;
+      }
+      .welcome-section{
+          @extend .paper-white;
+          height: 160px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          box-shadow: 0px 4px 35px 7px rgba(237, 237, 246, 0.5);
+          .left{
+              display: flex;
+              flex-direction: column;
+              margin-left: 60px;
+              .welcome-heading {
+                  @extend .HEADING_1M_24;
+                  color: $text
+              };
+              .loggedin-status {
+                  @extend .PARAGRAPH_1R_16;
+                  color: $gray
+              }
+          }
+  
+          .right{
+              display: flex;
+              align-items: center;
+              margin-right: 40px;
+              .spending-display-card{
+                  @extend .paper-white;
+                  height: 120px;
+                  width: 160px;
+                  margin: 10px;
+                  display: flex;
+                  flex-direction: column;
+                 // justify-content: center;
+                  align-items: center;
+                  border: 1px solid #E3E5E9;
+                  box-sizing: border-box;
+                  border-radius: 5px;
+                  .top-border {
+                      align-self: flex-start;
+                      height: 8.5px;
+                      width: 100%;
+                      border-top-left-radius: 5px;
+                      border-top-right-radius: 5px;
+                  }
+                  .green {
+                      background-color: $green;
+                  }
+                  .purple {
+                      background-color: $purple;
+                  }
+                  .available-spend {
+                      display: flex;
+                      flex-direction: column;
+                      align-items: center;
+                      justify-content: center;
+                      .mt {
+                          margin-top: 29px
+                      };
+                      .separator-line {
+                          height: 1px;
+                          background-color: $lightGray;
+                          width: 80px;
+                      }
+                      .spend-label{
+                          @extend .PARAGRAPH_2R_12;
+                          color: $text;
+                      };
+  
+                      .amount-label{
+                          @extend .HEADING_1M_24;
+                          color: $blue;
+                      };
+                      .spend-account-label{
+                          @extend .PARAGRAPH_2R_12;
+                          color: $text;
+                          margin-top: 10px;
+                      };
+  
+                      .amount-account-label{
+                          @extend .HEADING_1M_24;
+                          color: $blue;
+                      };
+                      .spend-account-sub-text{
+                          color: $gray;
+                          margin-top: 10px;
+                      }
+                  }
+              }
+          }
+      }
+  }
+
+  .wrapper-verify-identity{
+    padding-top: 14px;
+    @media (max-width: $md) {
+        padding-top: 52px;
+      }
+  }
+
+  .take-photo-content-height{
+    height: 175px;
+    @media (min-width: 320px) {
+        height: 124px;
+        }
+    @media (min-width: 375px) {
+        height: 148px;
+        }
+    @media (min-width: 425px) {
+        height: 171px;
+      }
+    @media (min-width: 768px) {
+        height: 165px;
+      }
+  }
+
+  .large-screen-full-width {
+    @media (max-width: $break-l) {
+        max-width: 100%;
+        flex: 0 0 100%;
+        }
+  }

@@ -1,0 +1,636 @@
+.dashboard-title-header {
+  padding: 20px 40px 0;
+  position: relative;
+
+  @media (max-width: $md) {
+    padding: 0;
+  }
+
+  // @media (max-width: $sm) {
+  //   padding: 12px 20px 0;
+  // }
+  .base-small-card & {
+    @media (min-width: $md) {
+      margin-left: -40px;
+      margin-right: -40px;
+    }
+  }
+
+  .back-link {
+    position: relative;
+    text-align: center;
+    display: block;
+    width: 100%;
+
+    svg {
+      position: absolute;
+      top: 7px;
+      left: 0;
+    }
+  }
+}
+
+.auth-layout {
+  // @media (min-width: $md) {
+  height: 100vh;
+  overflow: auto;
+
+  // }
+  .AMOUNT_r_48 {
+    // @media (max-width: $break-xxl) {
+    //   font-size: 36px;
+    // }
+    // @media (max-width: $break-l) {
+    //   font-size: 32px;
+    // }
+  }
+
+  .HEADING_1M_24 {
+    // @media (max-width: $break-xxl) {
+    //   font-size: 22px;
+    // }
+    // @media (max-width: $break-xl) {
+    //   font-size: 20px;
+    // }
+  }
+
+  .HEADING_2R_20 {
+    // @media (max-width: $break-xxl) {
+    //   font-size: 18px;
+    // }
+    // @media (max-width: $break-xl) {
+    //   font-size: 16px;
+    // }
+  }
+
+  // &.authDirectDeposite {
+  //   .content-col {
+  //     padding-top: 50px;
+  //   }
+  // }
+  &.otp-view {
+    .logo {
+      max-width: 458px;
+      margin-left: auto;
+      margin-right: auto;
+
+      @media (max-width: 767px) {
+        max-width: 420px;
+      }
+
+      @media (max-width: 479px) {
+        max-width: 320px;
+      }
+
+    }
+  }
+
+  // &.mainLogin {
+  //   .content-col {
+  //     padding-top: 80px !important;
+  //   }
+  // }
+  .info-col {
+    .head {
+      padding-top: 60px;
+      padding-left: 60px;
+    }
+
+    .banner-img {
+      width: 100%;
+      // height: calc(100% - 100px);
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .content-col {
+    display: flex;
+    flex-direction: column;
+    padding-top: 80px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 40px;
+
+    @media (max-width: $break-xl) {
+      padding-top: 20px;
+    }
+
+    @media (max-width: $break-l) {
+      padding-top: 20px;
+    }
+
+    @media (max-width: $md) {
+      // position: fixed;
+      // top: 0;
+      // left: 0;
+      // width: 100vw;
+      // height: 100vh;
+      // overflow: auto;
+    }
+
+    @media (max-width: $break-s) {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    .logo-wrapper {
+      @media (max-width: $break-xl) {
+        display: none;
+      }
+
+      &.show {
+        @media (max-width: $break-xl) {
+          display: block;
+        }
+      }
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 16px;
+      position: relative;
+
+      .back-link {
+        position: absolute;
+        left: 0;
+      }
+
+      img {
+        height: 45px;
+      }
+    }
+
+    .AMOUNT_r_48 {
+      @media (max-width: $sm) {
+        font-size: 42px;
+      }
+    }
+  }
+
+  .main-title {
+    margin-bottom: 36px;
+    // @media (max-width: $break-xxl) {
+    //   margin-bottom: 34px;
+    // }
+  }
+
+  .term-text {
+    color: $gray;
+
+    a {
+      text-decoration: none;
+    }
+
+    button {
+      padding: 0;
+      background: transparent;
+      border: 0;
+      color: $primary;
+      cursor: pointer;
+      outline: none;
+    }
+  }
+
+  .child-wrapper {
+    padding-top: 16px;
+
+    @media (max-width: $break-l) {
+      padding-top: 0px;
+    }
+  }
+
+  .render-form,
+  .item-wrapper {
+    max-width: 568px;
+    // max-width: 335px;
+    margin-left: auto;
+    margin-right: auto;
+
+    @media (max-width: $break-xxl) {
+      max-width: 490px;
+    }
+
+    @media (max-width: $break-xl) {
+      max-width: 452px;
+    }
+
+    @media (max-width: $break-l) {
+      max-width: 420px;
+    }
+
+    .need-help {
+      margin-top: -18px;
+    }
+  }
+
+  .render-form {
+    .m-title {
+      font-weight: 500;
+      font-size: 34px;
+      line-height: 40px;
+      letter-spacing: 0.3px;
+
+      @media (max-width: $break-xl) {
+        font-size: 30px;
+      }
+
+      @media (max-width: $break-l) {
+        font-size: 24px;
+      }
+    }
+  }
+
+  .copy-text {
+    color: $gray;
+  }
+
+  .head-text-color {
+    color: $primary-text-color;
+  }
+
+  .second-login {
+    max-width: 568px;
+    margin-left: auto;
+    margin-right: auto;
+
+    @media (max-width: $break-xxl) {
+      max-width: 490px;
+    }
+
+    @media (max-width: $break-xl) {
+      max-width: 452px;
+    }
+
+    @media (max-width: $break-l) {
+      max-width: 420px;
+    }
+
+    @media (max-width: $md) {
+      max-width: 420px;
+    }
+
+    .acc-creation-title-info {
+      h2 {
+        font-weight: 500;
+        font-size: 26px;
+        line-height: 40px;
+        letter-spacing: 0.3px;
+      }
+    }
+
+    .btn {
+      margin-top: 18px;
+      max-width: 100%;
+    }
+
+    .theme-card {
+      padding: 0;
+      box-shadow: none;
+    }
+  }
+}
+
+.tax-refund-heading h2 {
+  padding-left: 24px !important;
+  padding-right: 10px !important;
+}
+
+.joint {
+  &-invited {
+    hr {
+      margin: 32px auto;
+    }
+  }
+
+  &-request {
+    hr {
+      margin: 23px auto 32px;
+    }
+  }
+}
+
+.overlay {
+  pointer-events: none;
+}
+
+.teenOtpVerify {
+  .otp-form {
+    .btn {
+      margin-top: 0 !important;
+    }
+  }
+}
+
+.phone-mendatory-title {
+  font-weight: 500 !important;
+  font-size: 24px !important;
+  line-height: 1.66 !important;
+  letter-spacing: 0.3px !important;
+}
+
+.otp-form {
+
+  // max-width: 446px;
+  // @media (max-width: $sm) {
+  //   max-width: 324px;
+  // }
+  .item-wrapper {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 568px;
+
+    @media (max-width: $break-xxl) {
+      max-width: 490px;
+    }
+
+    @media (max-width: $break-xl) {
+      max-width: 452px;
+    }
+
+    @media (max-width: $break-l) {
+      max-width: 324px;
+    }
+
+    @media (max-width: $md) {
+      max-width: 420px;
+    }
+
+    @media (max-width: $break-s) {
+      max-width: 320px;
+    }
+
+    .formattedStr {
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      overflow: hidden;
+      display: block;
+    }
+
+    .btn-row {
+      --bs-gutter-x: 28px !important;
+
+      @media (max-width: $break-xxl) {
+        --bs-gutter-x: 24px !important;
+      }
+
+      @media (max-width: $break-xl) {
+        --bs-gutter-x: 22px !important;
+      }
+
+      @media (max-width: $break-l) {
+        --bs-gutter-x: 16px !important;
+      }
+
+      @media (max-width: $md) {
+        --bs-gutter-x: 20px !important;
+      }
+
+      @media (max-width: $break-s) {
+        --bs-gutter-x: 16px !important;
+      }
+    }
+  }
+
+  .otp-inputsWrapper {
+    margin-bottom: 40px;
+    position: relative;
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
+
+    .HEADING_1R_24 {
+      @media (max-width: $break-l) {
+        font-size: 20px;
+        line-height: 28px;
+        letter-spacing: 0.270833px;
+      }
+
+      @media (max-width: $break-s) {
+        font-size: 18px;
+        line-height: 25px;
+      }
+    }
+
+    .divider {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .error {
+      padding-top: 8px;
+      color: $danger;
+      position: absolute;
+      left: 0;
+      top: 100%;
+      opacity: 0.8;
+    }
+
+    .otp-input {
+      flex-grow: 1;
+      display: block;
+
+      &:not(:first-child) {
+        margin-left: 4px;
+      }
+
+      &:nth-child(4) {
+        margin-left: 44px;
+
+        @media (max-width: $break-xxl) {
+          margin-left: 44;
+        }
+
+        @media (max-width: $break-xl) {
+          margin-left: 44px;
+        }
+
+        @media (max-width: $break-l) {
+          margin-left: 32px;
+        }
+
+        @media (max-width: $md) {
+          margin-left: 41px;
+        }
+
+        @media (max-width: $break-s) {
+          margin-left: 31px;
+        }
+      }
+
+      input {
+        width: 46px !important;
+        height: 46px;
+        background: $ghost-white;
+        border-radius: 3px;
+        border: 0;
+
+        .base-new-small-card & {
+          width: 46px !important;
+          height: 46px;
+
+          @media (max-width: $break-xl) {
+            width: 46px !important;
+            height: 46px;
+          }
+
+          @media (max-width: $break-l) {
+            width: 46.7px !important;
+            height: 46.7px;
+          }
+
+          @media (max-width: $md) {
+            width: 60px !important;
+            height: 60px;
+          }
+
+          @media (max-width: $break-s) {
+            width: 46px !important;
+            height: 46px;
+          }
+        }
+
+        @media (max-width: $break-xxl) {
+          width: 46px !important;
+          height: 46px;
+        }
+
+        @media (max-width: $break-xl) {
+          width: 46px !important;
+          height: 46px;
+        }
+
+        @media (max-width: $break-l) {
+          width: 46.7px !important;
+          height: 46.7px;
+        }
+
+        @media (max-width: $md) {
+          width: 60px !important;
+          height: 60px;
+        }
+
+        @media (max-width: $break-s) {
+          width: 46px !important;
+          height: 46px;
+        }
+      }
+    }
+  }
+
+  .otp-inputs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 -2px;
+    margin-bottom: 40px;
+    position: relative;
+
+    .error {
+      padding-top: 8px;
+      color: $danger;
+      position: absolute;
+      left: 0;
+      top: 100%;
+      opacity: 0.8;
+    }
+
+    .divider {
+      width: 40px;
+      display: block;
+      min-width: 40px;
+      text-align: center;
+    }
+
+    .form-group {
+      padding: 0 2px;
+
+      .form-control {
+        height: 64px;
+        text-align: center;
+      }
+    }
+  }
+}
+
+.avatar-dropdoen {
+  .dropdown-toggle {
+    all: initial;
+    background: $yellow !important;
+    width: 48px;
+    height: 48px;
+    border-radius: 100%;
+    font-family: "SF Pro Text";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &::after {
+      display: none;
+    }
+  }
+
+  .dropdown-menu {
+    padding: 13px 0;
+    border: 0;
+    box-shadow: 0px 7px 64px rgba(0, 0, 0, 0.07);
+    border-radius: 5px;
+    margin-top: 9px !important;
+
+    .dropdown-item {
+      display: flex;
+      align-items: center;
+      padding: 6px 25px;
+      background: transparent;
+
+      &:hover {
+        color: $primary;
+      }
+
+      .icon-wrapper {
+        width: 24px;
+        display: flex;
+        justify-content: center;
+        margin-right: 16px;
+      }
+    }
+
+    .dropdown-divider {
+      margin-left: 19.5px;
+      margin-right: 19.5px;
+    }
+  }
+}
+
+.auth-please-verify {
+  .title {
+    max-width: 552px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 22px;
+    line-height: 1.272727;
+    letter-spacing: 0.270833px;
+  }
+
+  .content {
+    max-width: 514px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.verify-otp-heading {
+  // font-family: SF Pro Text;
+  // font-style: normal;
+  // font-weight: 500 ;
+  font-size: 24px !important;
+  line-height: 1.666666666666 !important; //40px;
+  letter-spacing: 0.3px !important;
+}

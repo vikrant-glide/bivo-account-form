@@ -1,0 +1,389 @@
+.btn {
+  font-family: "SF Pro Text";
+  outline: none;
+  box-shadow: none !important;
+
+  &-outline-primary,
+  &-outline-primary-200 {
+    height: 48px;
+
+    &:active,
+    &:hover {
+      &:not(:disabled) {
+        color: $white !important;
+      }
+    }
+
+    &.outline-fix {
+      background: transparent !important;
+
+      &:active,
+      &:hover {
+        &:not(:disabled) {
+          color: $primary !important;
+        }
+      }
+    }
+  }
+
+  &-primary,
+  &-primary-200 {
+    height: 48px;
+    color: $white !important;
+  }
+
+  &-alice-blue {
+    height: 48px;
+    color: $primary !important;
+  }
+
+  &.f-240 {
+    width: 240px;
+  }
+
+  &.f-292 {
+    width: 292px;
+  }
+
+  &.f-300 {
+    width: 300px;
+  }
+
+  &.f-326 {
+    width: 326px;
+    max-width: 100%;
+  }
+
+  @media (min-width: $sm) {
+    &.f-sm-240 {
+      width: 240px !important;
+    }
+
+    &.f-sm-292 {
+      width: 292px !important;
+    }
+
+    &.f-sm-300 {
+      width: 300px !important;
+    }
+
+    &.f-sm-326 {
+      width: 326px !important;
+      max-width: 100% !important;
+    }
+  }
+
+  &.base-btn {
+    display: block;
+    width: 100%;
+    max-width: $baseSize;
+    margin-left: auto;
+    margin-right: auto;
+
+    &-sm {
+      display: block;
+      width: 100%;
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 292px;
+    }
+  }
+}
+
+.back-link-wrapper {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.back-link {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0.270833px;
+  color: $primary-text-color !important;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  padding: 0;
+
+  &:focus,
+  &:focus-visible {
+    outline: none;
+  }
+
+  // &:hover {
+  //   text-decoration: underline;
+  // }
+  svg {
+    margin-right: 16px;
+  }
+}
+
+.auth-back-title {
+  position: relative;
+  max-width: 444px;
+  margin: 20px auto 24px;
+  text-align: center;
+
+  &.lg {
+    max-width: initial;
+    margin: 0 40px;
+
+    @media (max-width: $sm) {
+      margin: 0 10px;
+    }
+  }
+
+  .back-link {
+    position: absolute;
+    left: 0;
+    top: 7px;
+  }
+}
+
+.toggle-btn {
+  width: 32px;
+  height: 16.94px;
+  position: relative;
+  background: $lightGray;
+  border: 0;
+  box-shadow: none;
+  cursor: pointer;
+  border-radius: 100px;
+  padding: 0;
+  transition: 0.3s;
+
+  &::before {
+    content: "";
+    transition: inherit;
+    border-radius: 100%;
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    background: $white;
+    top: 2px;
+    left: 2px;
+  }
+
+  &.active {
+    background: $primary;
+
+    &::before {
+      left: calc(100% - 15px);
+    }
+  }
+
+  &:focus,
+  &:focus-visible {
+    outline: none;
+  }
+
+}
+
+.teen-earn-btns {
+  .btn {
+    height: 32px;
+    min-width: 160px;
+
+    @media (max-width: $sm) {
+      min-width: auto;
+      width: 50%;
+    }
+  }
+}
+
+.help-btn {
+  position: relative;
+
+  .isMessage {
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    background: $danger;
+    display: block;
+    pointer-events: none;
+    top: 4px;
+    right: 9px;
+    position: absolute;
+  }
+}
+
+.link-tab {
+  display: flex;
+  align-items: center;
+  // justify-content: center;
+
+  padding: 0;
+  gap: 30px;
+  overflow: auto;
+
+  // flex-wrap: wrap;
+
+  &.border-line {
+    li {
+      flex-grow: 1;
+
+      a {
+        width: 100%;
+        min-height: initial;
+        padding-bottom: 4px;
+        color: $text;
+        background: transparent !important;
+        border-bottom: 2px solid $ghost-white;
+
+        &:hover,
+        &.active {
+          color: $primary;
+          border-color: $primary;
+        }
+      }
+    }
+  }
+
+  &.setting-statement {
+    li {
+      a {}
+    }
+  }
+
+  li {
+    list-style: none;
+    white-space: nowrap;
+
+    a {
+      width: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 32px;
+      text-decoration: none;
+      text-align: center;
+      background: $white;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 18px;
+      letter-spacing: 0.4px;
+
+      @media (max-width: $sm) {
+        font-size: 14px;
+      }
+
+      &:hover,
+      &.active {
+        background: $primary;
+        color: #fff;
+      }
+    }
+  }
+}
+
+.tab-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: 30px; // Controls equal spacing for everything
+  padding: 0;
+
+  .tab-item {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 26px;
+    background: $light;
+    color: $secondary;
+    border-radius: 999px;
+    font-family: SF Pro Text;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    text-align: center;
+    white-space: nowrap;
+    transition: all 0.2s ease-in-out;
+
+    &:hover,
+    &.active {
+      background: $primary;
+      color: #fff;
+    }
+  }
+
+  .pdf-tab {
+    background: transparent;
+    padding: 0;
+    gap: 8px; 
+
+    &:hover,
+      &.active {
+        background: transparent !important;
+        color: $primary !important;
+      }
+    .pdf-label {
+      color: $primary;
+      font-family: SF Pro Text;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 1.375; // 22px;
+      letter-spacing: 0.4px;
+    }
+  }
+
+  // Responsive adjustments
+
+  @media (max-width: 768px) {
+    gap: 18px;
+
+    .tab-item {
+      font-size: 14px;
+      padding: 10px 18px;
+    }
+
+    .pdf-tab .pdf-label {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 450px) {
+    gap: 16px;
+
+    .tab-item {
+      font-size: 12px;
+      padding: 8px 15px;
+    }
+
+    .pdf-tab .pdf-label {
+      font-size: 12px;
+    }
+  }
+
+  @media (max-width: 390px) {
+    gap: 8px;
+
+    .tab-item {
+      font-size: 11px;
+      padding: 6px 12px;
+    }
+
+    .pdf-tab .pdf-label {
+      font-size: 11px;
+    }
+  }
+}
+.responsive-width {
+  width: 80%;
+
+  @media (max-width: 768px) {
+    width: 80%;
+  }
+
+  @media (max-width: 425px) {
+    width: 65%;
+  }
+}

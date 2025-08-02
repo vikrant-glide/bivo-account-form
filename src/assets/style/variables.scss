@@ -1,0 +1,123 @@
+// Variable overrides
+
+$primary: #478df7;
+
+$primary-100: #8ec2f2;
+$primary-200: #478df7;
+$primary-300: #2f5bea;
+$primary-400: #0070d2;
+$danger: #eb5757;
+
+$blue: $primary !default;
+
+//datepicker variables
+
+$datepicker__selected-color: $primary-400;
+$datepicker__border-color: #dddbda;
+$datepicker__muted-color: #706e6b;
+
+$header: 90px;
+
+//card sizes.amount-input-wrapper
+$base-small-card: 420px;
+$base-medium-card: 480px;
+$base-medium-large-card: 650px;
+$base-large-card: 806px;
+
+$base-new-small-card: 458px;
+
+//screen sizes
+$break-xxl: 1919.98px; //1920px
+$break-xl: 1439.98px; //1440px
+$break-l: 1023.98px; //1024px
+$break-s: 479.98px; //480px
+
+$xxxl: 1499px;
+$xxl: 1299.98px;
+$xl: 1199.98px;
+$lg: 991.98px;
+$ml: 860.98px;
+$md: 767.98px;
+$sm: 575.98px;
+
+$grid-breakpoints: (
+  xs: 0,
+  break-s: 480px,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  break-l: 1024px,
+  xxl: 1400px,
+  break-xl: 1440px,
+  break-xxl: 1920px,
+) !default;
+
+$baseSize: 420px;
+
+$largeDesktop: $xl;
+$desktop: $lg;
+$tablet: $md;
+$phone: $sm;
+
+$primary-text-color: #071b32;
+$gray-text-100: #77869e;
+$gray-boder-color: #e3e5e9;
+
+$ghost-white: #f8f8fa;
+$checkbox-color: #eaeaeab5;
+$dark-blue: #012b72;
+$dark-blue-100: #1c407c;
+$light-blue: #7cb0ff;
+$green-vogue: #042c5c;
+
+// typeography colors
+$DNU_1: #478df7;
+$DNU_2: #042c5c;
+$black: #000000;
+$DNU_dark_blue: $dark-blue;
+$blue: #478df7;
+$green: #2ad95a;
+$gray: #77869e;
+$mediumGray: #b4b4b4;
+$lightGray: #e3e5e9;
+$extraLightGray: #ededf7;
+$red: $danger;
+
+$darkBlue: $dark-blue;
+$text: $primary-text-color;
+$white: #ffffff;
+$whiteGray: #f0f0f0;
+$lightBlue: #dae9ff;
+$nonActiveButton: #7eaff9;
+$error-validation: #ed3237;
+$alice-blue: #eff5ff;
+$raven: #6c757d;
+$light-sky-blue: #f1f3fb;
+$purple: #c3bcee;
+$grey-bg-color: #241616;
+$light-green: #bceeca;
+$yellow: #ffdca8;
+
+$theme-colors: () !default;
+$theme-colors: map-merge(
+  (
+    "primary": $primary,
+    "base-primary": $primary-text-color,
+    "primary-100": $primary-100,
+    "primary-200": $primary-200,
+    "primary-300": $primary-300,
+    "dark-blue": $dark-blue,
+    "success": $green,
+    "ghost-white": $ghost-white,
+    "gray": $gray,
+    "light-gray": $lightGray,
+    "light-green": $light-green,
+    "danger": $danger,
+    "purple": $purple,
+    "yellow": $yellow,
+    "alice-blue": $alice-blue,
+    "text": $primary-text-color,
+  ),
+  $theme-colors
+);

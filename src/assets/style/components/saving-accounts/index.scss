@@ -1,0 +1,529 @@
+.logo-container {
+  display: flex;
+  padding: 0 60px;
+
+  &.head {
+    padding: 0 10px;
+
+    .logo {
+      height: auto;
+    }
+  }
+
+  .logo {
+    height: 80px;
+    width: 90px;
+  }
+  .logo-company {
+    height: 80px;
+    width: 160px;
+  }
+}
+
+.white-background {
+  background-color: $white;
+}
+
+.saving-container {
+  display: flex;
+  flex-wrap: wrap;
+
+  .sidebar-backdrop {
+    position: fixed;
+    z-index: 1;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(#000, 0.5);
+  }
+
+  .sidebar-wrapper {
+    flex: 0 0 300px;
+    max-width: 300px;
+
+    // @media (max-width: $xxl) {
+    //   flex: 0 0 270px;
+    //   max-width: 270px;
+    // }
+    @media (max-width: $break-xl) {
+      flex: 0 0 238px;
+      max-width: 238px;
+    }
+
+    @media (max-width: $break-l) {
+      flex: 0 0 250px;
+      max-width: 250px;
+    }
+
+    @media (max-width: $md) {
+      position: fixed;
+      height: 100vh;
+      z-index: 100;
+      width: 300px;
+      max-width: 300px;
+      transform: translateX(-100%);
+      transition: 0.2s;
+    }
+
+    &.active {
+      @media (max-width: $lg) {
+        transform: translateX(0);
+      }
+    }
+  }
+
+  .content-wraper {
+    flex: 0 0 calc(100% - 300px);
+    max-width: calc(100% - 300px);
+    // @media (max-width: $xxl) {
+    //   flex: 0 0 calc(100% - 270px);
+    //   max-width: calc(100% - 270px);
+    // }
+
+    @media (max-width: $break-xl) {
+      flex: 0 0 calc(100% - 238px);
+      max-width: calc(100% - 238px);
+    }
+
+    @media (max-width: $break-l) {
+      flex: 0 0 calc(100% - 250px);
+      max-width: calc(100% - 250px);
+    }
+
+    @media (max-width: $md) {
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+  }
+
+  .ghost-white-bg {
+    background-color: $ghost-white;
+  }
+
+  .main-sidebar {
+    background: $white;
+    margin-bottom: 20px;
+
+    @media (max-width: $md) {
+      width: 250px;
+      height: 100%;
+      margin: 0;
+      overflow: auto;
+      padding-bottom: 50px;
+    }
+
+    .logo-container {
+      @media (max-width: $md) {
+        position: sticky;
+        top: 0;
+        background: $white;
+      }
+    }
+
+    .list-title {
+      color: $DNU_dark_blue;
+      margin: 20px;
+    }
+
+    .list-item {
+      cursor: pointer;
+      display: flex;
+      margin: 0px;
+      text-decoration: none;
+      padding: 12px 0;
+
+      // width: 80%;
+      img {
+        width: 25px;
+        height: 20px;
+        margin: 0 16px 0 20px;
+      }
+
+      span {
+        color: $text;
+      }
+
+      &:hover,
+      &.active {
+        background: $light-sky-blue;
+        border-right: 5px solid $primary;
+      }
+
+      .sub-item {
+        color: #535461;
+      }
+
+      .sub-item-padding {
+        margin-left: 46px;
+      }
+    }
+  }
+
+  .topbar-section {
+    display: flex;
+    background: $white;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    position: relative;
+    height: 78px;
+
+    .btn {
+      @media (max-width: $md) {
+        padding-left: 0;
+      }
+    }
+
+    .center-content {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  .open-account {
+    .bullet-points-container {
+      padding: 0;
+      padding-left: 1em;
+      list-style: none;
+
+      li {
+        color: $text;
+        margin: 10px 0px;
+      }
+
+      li:before {
+        content: "• ";
+        color: $gray-text-100;
+        font-weight: bold;
+        display: inline-block;
+        width: 16px;
+        margin-left: -1em;
+        transform: scale(1.5);
+      }
+    }
+
+    .terms-conditions {
+      .container {
+        display: block;
+        position: relative;
+        padding-left: 35px;
+        margin-bottom: 22px;
+        cursor: pointer;
+        font-size: 12px;
+        user-select: none;
+      }
+
+      a {
+        color: $DNU_1;
+      }
+
+      /* Hide the browser's default checkbox */
+      .container input {
+        position: absolute;
+        opacity: 0;
+        cursor: pointer;
+        height: 0;
+        width: 0;
+      }
+
+      /* Create a custom checkbox */
+      .checkmark {
+        position: absolute;
+        top: -3px;
+        left: 0;
+        height: 25px;
+        width: 25px;
+        background-color: $white;
+      }
+
+      /* On mouse-over, add a grey background color */
+      .container:hover input ~ .checkmark {
+        background-color: $white;
+      }
+
+      /* When the checkbox is checked, add a blue background */
+      .container input:checked ~ .checkmark {
+        background-color: $white;
+      }
+
+      /* Create the checkmark/indicator (hidden when not checked) */
+      .checkmark:after {
+        content: "";
+        position: absolute;
+        display: none;
+      }
+
+      /* Show the checkmark when checked */
+      .container input:checked ~ .checkmark:after {
+        display: block;
+      }
+
+      /* Style the checkmark/indicator */
+      .container .checkmark:after {
+        left: 9px;
+        top: 5px;
+        width: 6px;
+        height: 13px;
+        border: solid$green;
+        border-width: 0 3px 3px 0;
+        -webkit-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        transform: rotate(45deg);
+      }
+    }
+  }
+
+  .account-opened {
+    border-radius: 10px;
+
+    .card {
+      padding: 28px 40px 40px;
+      background: $white;
+      box-shadow: 0px 0px 35px 7px rgb(237 237 247 / 50%);
+      border: 0;
+      border-top: 10px solid $primary;
+      border-radius: 10px;
+
+      .card-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        max-width: 360px;
+        text-align: center;
+        margin: 0 auto;
+      }
+    }
+  }
+
+  .verify-social {
+    img {
+      height: 140px;
+      width: 140px;
+    }
+
+    .form-group {
+      max-width: 164px;
+      margin: 0 auto 18px;
+    }
+
+    .form-control {
+      text-align: center;
+      font-size: 18px;
+      color: $primary-text-color;
+
+      &::placeholder {
+        color: $primary-text-color;
+      }
+    }
+
+    .input-wrapper {
+      padding: 18px;
+      border: 1px solid $gray-text-100;
+      box-sizing: border-box;
+      border-radius: 7px;
+      max-width: 289px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+
+      .input-mask {
+        max-width: 164px;
+        margin-left: auto;
+        margin-right: auto;
+
+        input {
+          text-align: center;
+        }
+      }
+
+      label {
+        color: $gray-text-100;
+        margin: 18px 0px 20px;
+
+        &:empty {
+          display: none;
+        }
+      }
+
+      p {
+        // color: $darkBlue;
+        // margin: 0;
+        .info {
+          margin: 0 5px 0 0;
+          border-radius: 50%;
+          padding: 2px 5px;
+          border: 1px solid $darkBlue;
+        }
+      }
+    }
+  }
+
+  .automatic-savings {
+    .card-wrapper {
+      img {
+        height: 140px;
+        width: 140px;
+      }
+
+      // p {
+      //   padding: 10px 50px;
+      //   text-align: center;
+      //   a {
+      //     color: $DNU_1;
+      //   }
+      // }
+    }
+
+    // .btn-containers {
+    //   display: flex;
+    //   width: 100%;
+    //   justify-content: space-between;
+    //   margin-bottom: 20px;
+    //   .btn {
+    //     width: 47%;
+    //     margin: 0;
+    //     &.btn-secondary {
+    //       background: $white;
+    //       border: 1px solid $DNU_1;
+    //       color: $DNU_1;
+    //     }
+    //   }
+    // }
+  }
+
+  .auto-savings {
+    .nav.nav-tabs {
+      max-width: 532px;
+      display: flex;
+      background: $white;
+      margin: 25px auto;
+
+      .nav-link {
+        flex: 1;
+        color: $text;
+        text-align: center;
+        font-size: 12px;
+
+        &:hover,
+        &.active {
+          background: $DNU_1;
+          color: $white;
+          border: none;
+          border-radius: 0;
+          text-align: center;
+        }
+      }
+    }
+
+    .theme-card {
+      // width: 100%;
+      // padding: 30px;
+      // border: 0;
+      text-align: center;
+
+      img {
+        height: 140px;
+        width: 140px;
+      }
+
+      p {
+        max-width: 280px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+      }
+
+      // .btn {
+      //   width: 70%;
+      // }
+    }
+  }
+}
+
+// css related to the date time frequency selector component
+.date-frequency-selector {
+  .form-group {
+    select {
+      width: 100%;
+      background: $ghost-white;
+      border-radius: 3px;
+      height: 44px;
+      border: none;
+      color: $primary-text-color;
+
+      &:focus-visible {
+        outline: none;
+        box-shadow: 0px 0px 35px 7px rgba($extraLightGray, 0.5);
+      }
+    }
+  }
+
+  .frequency-container {
+    border-top-color: $lightGray;
+    border-top-width: 1px;
+    border-top-style: solid;
+
+    background: $ghost-white;
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    padding: 0;
+    white-space: nowrap;
+    overflow-y: hidden;
+    margin: 0;
+
+    li {
+      min-height: 56px;
+      color: $gray-text-100;
+      text-align: center;
+      cursor: pointer;
+      text-decoration: none;
+      min-width: 62px;
+      margin: 0px 3px;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+
+      .active-label {
+        display: block;
+      }
+
+      &:hover {
+        color: $darkBlue;
+      }
+
+      &.focus {
+        color: $darkBlue;
+      }
+
+      &.active {
+        color: $darkBlue;
+        font-weight: 700;
+        font-size: 12.5px;
+      }
+    }
+  }
+}
+
+.auto-save {
+  .HEADING_1M_24 {
+    @media (max-width: $sm) {
+      font-size: 20px;
+      margin-bottom: 0px !important;
+    }
+  }
+
+  .PARAGRAPH_1R_16 {
+    @media (max-width: $sm) {
+      font-size: 13px;
+    }
+  }
+}
+
+.no-scroll {
+  overflow: hidden;
+}

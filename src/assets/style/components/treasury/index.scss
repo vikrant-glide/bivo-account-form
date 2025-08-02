@@ -1,0 +1,52 @@
+.treasury-header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 2px solid #E3E5E9;
+  padding-bottom: 8px;
+  width: 100%;
+  max-width: 760px;
+}
+
+.treasury-title-part {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.treasury-title-holding {
+  margin-bottom: -10px;
+  border-bottom: 2px solid #478DF7;
+  color: #478DF7;
+}
+
+.treasury-border {
+  border: 1px solid #E3E5E9;
+  margin: 12px 0;
+}
+
+.trade-amount {
+  border: 1px solid #478DF7;
+  color: #478DF7;
+  border-radius: 8px;
+  background-color: #EFF5FF;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.treasury-buy-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-top: 18px;
+
+  .single-item {
+    display: flex;
+    padding: 6px 12px;
+    width: 100%;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,55 @@
+.input-box-border {
+  border: 1px solid $lightGray;
+  border-radius: 8px;
+}
+
+.nb-flex-grow {
+  img {
+    vertical-align: initial;
+  }
+
+  .form-group {
+    margin-bottom: 0px !important;
+
+    .form-control {
+      background: none !important;
+    }
+  }
+}
+
+.country-select {
+  background: $white;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  // margin: 0 1px;
+}
+
+.bank-icon {
+  margin-bottom: -6px;
+}
+
+.select-country-title {
+  font-size: 24px !important;
+}
+
+.select-country-wrapper {
+  // max-height: calc(100vh - 358px);
+  // overflow-y: auto;
+
+  // @media screen and (max-width: 767px) {
+  //   max-height: calc(100vh - 220px);
+  // }
+}
+
+#scroll-select-country::-webkit-scrollbar-track {
+  border-radius: 6px;
+}
+
+#scroll-select-country::-webkit-scrollbar {
+  width: 2px;
+}
+
+#scroll-select-country::-webkit-scrollbar-thumb {
+  border-radius: 8px;
+  background-color: #e7e7e7;
+}

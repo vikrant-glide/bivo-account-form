@@ -1,0 +1,843 @@
+/**
+  this file will have all the normall used css for eg. margin, padding, height,width, display
+  so we can specify these classes directly into the component and the inspiration in this taken from tailwind
+ **/
+body {
+  margin: 0;
+  font-family: "SF Pro Text";
+  scroll-behavior: smooth;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container-base {
+  width: 100%;
+  max-width: $baseSize;
+  margin-left: auto;
+  margin-right: auto;
+}
+.dashboard-main-container {
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.base-small-card {
+  max-width: $base-small-card; //420px
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+.base-medium-card {
+  max-width: $base-medium-card; //480px
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+.base-large-card {
+  max-width: $base-large-card; //420px
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  @media (max-width: $break-xl) {
+    max-width: $base-large-card;
+  }
+
+  @media (max-width: $break-l) {
+    max-width: $base-small-card;
+  }
+}
+
+.base-full-width {
+  @media (max-width: $break-l) {
+    max-width: $base-large-card !important;
+  }
+}
+
+.base-medium-large-card {
+  max-width: $base-medium-large-card;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  @media (max-width: $md) {
+    background: $white;
+    max-width: $base-small-card;
+  }
+}
+
+.bivo-container {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.base-container {
+  max-width: 335px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.account-number-list {
+  max-width: 452px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.g-n,
+.gx-n {
+  --bs-gutter-x: 31px !important;
+}
+
+.gx-10,
+.g-10 {
+  --bs-gutter-x: 10px !important;
+}
+.gy-10,
+.g-10 {
+  --bs-gutter-y: 10px !important;
+}
+
+.gx-12,
+.g-12 {
+  --bs-gutter-x: 12px !important;
+}
+.gy-12,
+.g-12 {
+  --bs-gutter-y: 12px !important;
+}
+.gx-13,
+.g-13 {
+  --bs-gutter-x: 13px !important;
+}
+.gy-13,
+.g-13 {
+  --bs-gutter-y: 13px !important;
+}
+.gx-14,
+.g-14 {
+  --bs-gutter-x: 14px !important;
+}
+.gy-14,
+.g-14 {
+  --bs-gutter-y: 14px !important;
+}
+.gx-15,
+.g-15 {
+  --bs-gutter-x: 15px !important;
+}
+.gy-15,
+.g-15 {
+  --bs-gutter-y: 15px !important;
+}
+.gx-17,
+.g-17 {
+  --bs-gutter-x: 17px !important;
+}
+.gy-17,
+.g-17 {
+  --bs-gutter-y: 17px !important;
+}
+.gx-18,
+.g-18 {
+  --bs-gutter-x: 18px !important;
+}
+.gy-18,
+.g-18 {
+  --bs-gutter-y: 18px !important;
+}
+.gx-19,
+.g-19 {
+  --bs-gutter-x: 19px !important;
+}
+.gy-19,
+.g-19 {
+  --bs-gutter-y: 19px !important;
+}
+.gx-20,
+.g-20 {
+  --bs-gutter-x: 20px !important;
+}
+.gy-20,
+.g-20 {
+  --bs-gutter-y: 20px !important;
+}
+.gx-22,
+.g-22 {
+  --bs-gutter-x: 22px !important;
+}
+.gy-22,
+.g-22 {
+  --bs-gutter-y: 22px !important;
+}
+.gx-25,
+.g-25 {
+  --bs-gutter-x: 25px !important;
+}
+.gy-25,
+.g-25 {
+  --bs-gutter-y: 25px !important;
+}
+.gx-28,
+.g-28 {
+  --bs-gutter-x: 28px !important;
+}
+.gy-28,
+.g-28 {
+  --bs-gutter-y: 28px !important;
+}
+.gx-30,
+.g-30 {
+  --bs-gutter-x: 30px !important;
+}
+.gy-30,
+.g-30 {
+  --bs-gutter-y: 30px !important;
+}
+.gx-31,
+.g-31 {
+  --bs-gutter-x: 31px !important;
+}
+.gy-31,
+.g-31 {
+  --bs-gutter-y: 31px !important;
+}
+.gx-32,
+.g-32 {
+  --bs-gutter-x: 32px !important;
+}
+.gy-32,
+.g-32 {
+  --bs-gutter-y: 32px !important;
+}
+.gx-36,
+.g-36 {
+  --bs-gutter-x: 36px !important;
+}
+.gy-36,
+.g-36 {
+  --bs-gutter-y: 36px !important;
+}
+.gx-40,
+.g-40 {
+  --bs-gutter-x: 40px !important;
+}
+.gy-40,
+.g-40 {
+  --bs-gutter-y: 40px !important;
+}
+
+@media (min-width: $sm) {
+  .gx-sm-10,
+  .g-sm-10 {
+    --bs-gutter-x: 10px !important;
+  }
+  .gy-sm-10,
+  .g-sm-10 {
+    --bs-gutter-y: 10px !important;
+  }
+
+  .gx-sm-12,
+  .g-sm-12 {
+    --bs-gutter-x: 12px !important;
+  }
+  .gy-sm-12,
+  .g-sm-12 {
+    --bs-gutter-y: 12px !important;
+  }
+
+  .gx-sm-13,
+  .g-sm-13 {
+    --bs-gutter-x: 13px !important;
+  }
+  .gy-sm-13,
+  .g-sm-13 {
+    --bs-gutter-y: 13px !important;
+  }
+  .gx-sm-14,
+  .g-sm-14 {
+    --bs-gutter-x: 14px !important;
+  }
+  .gy-sm-14,
+  .g-sm-14 {
+    --bs-gutter-y: 14px !important;
+  }
+  .gx-sm-15,
+  .g-sm-15 {
+    --bs-gutter-x: 15px !important;
+  }
+  .gy-sm-15,
+  .g-sm-15 {
+    --bs-gutter-y: 15px !important;
+  }
+  .gx-sm-17,
+  .g-sm-17 {
+    --bs-gutter-x: 17px !important;
+  }
+  .gy-sm-17,
+  .g-sm-17 {
+    --bs-gutter-y: 17px !important;
+  }
+  .gx-sm-18,
+  .g-sm-18 {
+    --bs-gutter-x: 18px !important;
+  }
+  .gy-sm-18,
+  .g-sm-18 {
+    --bs-gutter-y: 18px !important;
+  }
+  .gx-sm-19,
+  .g-sm-19 {
+    --bs-gutter-x: 19px !important;
+  }
+  .gy-sm-19,
+  .g-sm-19 {
+    --bs-gutter-y: 19px !important;
+  }
+  .gx-sm-20,
+  .g-sm-20 {
+    --bs-gutter-x: 20px !important;
+  }
+  .gy-sm-20,
+  .g-sm-20 {
+    --bs-gutter-y: 20px !important;
+  }
+  .gx-sm-22,
+  .g-sm-22 {
+    --bs-gutter-x: 22px !important;
+  }
+  .gy-sm-22,
+  .g-sm-22 {
+    --bs-gutter-y: 22px !important;
+  }
+  .gx-sm-25,
+  .g-sm-25 {
+    --bs-gutter-x: 25px !important;
+  }
+  .gy-sm-25,
+  .g-sm-25 {
+    --bs-gutter-y: 25px !important;
+  }
+  .gx-sm-28,
+  .g-sm-28 {
+    --bs-gutter-x: 28px !important;
+  }
+  .gy-sm-28,
+  .g-sm-28 {
+    --bs-gutter-y: 28px !important;
+  }
+  .gx-sm-30,
+  .g-sm-30 {
+    --bs-gutter-x: 30px !important;
+  }
+  .gy-sm-30,
+  .g-sm-30 {
+    --bs-gutter-y: 30px !important;
+  }
+  .gx-sm-31,
+  .g-sm-31 {
+    --bs-gutter-x: 31px !important;
+  }
+  .gy-sm-31,
+  .g-sm-31 {
+    --bs-gutter-y: 31px !important;
+  }
+  .gx-sm-32,
+  .g-sm-32 {
+    --bs-gutter-x: 32px !important;
+  }
+  .gy-sm-32,
+  .g-sm-32 {
+    --bs-gutter-y: 32px !important;
+  }
+  .gx-sm-36,
+  .g-sm-36 {
+    --bs-gutter-x: 36px !important;
+  }
+  .gy-sm-36,
+  .g-sm-36 {
+    --bs-gutter-y: 36px !important;
+  }
+  .gx-sm-40,
+  .g-sm-40 {
+    --bs-gutter-x: 40px !important;
+  }
+  .gy-sm-40,
+  .g-sm-40 {
+    --bs-gutter-y: 40px !important;
+  }
+}
+
+@media (min-width: $md) {
+  .gx-md-10,
+  .g-md-10 {
+    --bs-gutter-x: 10px !important;
+  }
+  .gy-md-10,
+  .g-md-10 {
+    --bs-gutter-y: 10px !important;
+  }
+
+  .gx-md-12,
+  .g-md-12 {
+    --bs-gutter-x: 12px !important;
+  }
+  .gy-md-12,
+  .g-md-12 {
+    --bs-gutter-y: 12px !important;
+  }
+
+  .gx-md-13,
+  .g-md-13 {
+    --bs-gutter-x: 13px !important;
+  }
+  .gy-md-13,
+  .g-md-13 {
+    --bs-gutter-y: 13px !important;
+  }
+  .gx-md-14,
+  .g-md-14 {
+    --bs-gutter-x: 14px !important;
+  }
+  .gy-md-14,
+  .g-md-14 {
+    --bs-gutter-y: 14px !important;
+  }
+  .gx-md-15,
+  .g-md-15 {
+    --bs-gutter-x: 15px !important;
+  }
+  .gy-md-15,
+  .g-md-15 {
+    --bs-gutter-y: 15px !important;
+  }
+  .gx-md-17,
+  .g-md-17 {
+    --bs-gutter-x: 17px !important;
+  }
+  .gy-md-17,
+  .g-md-17 {
+    --bs-gutter-y: 17px !important;
+  }
+  .gx-md-18,
+  .g-md-18 {
+    --bs-gutter-x: 18px !important;
+  }
+  .gy-md-18,
+  .g-md-18 {
+    --bs-gutter-y: 18px !important;
+  }
+  .gx-md-19,
+  .g-md-19 {
+    --bs-gutter-x: 19px !important;
+  }
+  .gy-md-19,
+  .g-md-19 {
+    --bs-gutter-y: 19px !important;
+  }
+  .gx-md-20,
+  .g-md-20 {
+    --bs-gutter-x: 20px !important;
+  }
+  .gy-md-20,
+  .g-md-20 {
+    --bs-gutter-y: 20px !important;
+  }
+  .gx-md-22,
+  .g-md-22 {
+    --bs-gutter-x: 22px !important;
+  }
+  .gy-md-22,
+  .g-md-22 {
+    --bs-gutter-y: 22px !important;
+  }
+  .gx-md-25,
+  .g-md-25 {
+    --bs-gutter-x: 25px !important;
+  }
+  .gy-md-25,
+  .g-md-25 {
+    --bs-gutter-y: 25px !important;
+  }
+  .gx-md-28,
+  .g-md-28 {
+    --bs-gutter-x: 28px !important;
+  }
+  .gy-md-28,
+  .g-md-28 {
+    --bs-gutter-y: 28px !important;
+  }
+  .gx-md-30,
+  .g-md-30 {
+    --bs-gutter-x: 30px !important;
+  }
+  .gy-md-30,
+  .g-md-30 {
+    --bs-gutter-y: 30px !important;
+  }
+  .gx-md-31,
+  .g-md-31 {
+    --bs-gutter-x: 31px !important;
+  }
+  .gy-md-31,
+  .g-md-31 {
+    --bs-gutter-y: 31px !important;
+  }
+  .gx-md-32,
+  .g-md-32 {
+    --bs-gutter-x: 32px !important;
+  }
+  .gy-md-32,
+  .g-md-32 {
+    --bs-gutter-y: 32px !important;
+  }
+  .gx-md-36,
+  .g-md-36 {
+    --bs-gutter-x: 36px !important;
+  }
+  .gy-md-36,
+  .g-md-36 {
+    --bs-gutter-y: 36px !important;
+  }
+  .gx-md-40,
+  .g-md-40 {
+    --bs-gutter-x: 40px !important;
+  }
+  .gy-md-40,
+  .g-md-40 {
+    --bs-gutter-y: 40px !important;
+  }
+}
+
+@media (min-width: $lg) {
+  .gx-lg-10,
+  .g-lg-10 {
+    --bs-gutter-x: 10px !important;
+  }
+  .gy-lg-10,
+  .g-lg-10 {
+    --bs-gutter-y: 10px !important;
+  }
+
+  .gx-lg-12,
+  .g-lg-12 {
+    --bs-gutter-x: 12px !important;
+  }
+  .gy-lg-12,
+  .g-lg-12 {
+    --bs-gutter-y: 12px !important;
+  }
+  .gx-lg-13,
+  .g-lg-13 {
+    --bs-gutter-x: 13px !important;
+  }
+  .gy-lg-13,
+  .g-lg-13 {
+    --bs-gutter-y: 13px !important;
+  }
+  .gx-lg-14,
+  .g-lg-14 {
+    --bs-gutter-x: 14px !important;
+  }
+  .gy-lg-14,
+  .g-lg-14 {
+    --bs-gutter-y: 14px !important;
+  }
+  .gx-lg-15,
+  .g-lg-15 {
+    --bs-gutter-x: 15px !important;
+  }
+  .gy-lg-15,
+  .g-lg-15 {
+    --bs-gutter-y: 15px !important;
+  }
+  .gx-lg-17,
+  .g-lg-17 {
+    --bs-gutter-x: 17px !important;
+  }
+  .gy-lg-17,
+  .g-lg-17 {
+    --bs-gutter-y: 17px !important;
+  }
+  .gx-lg-18,
+  .g-lg-18 {
+    --bs-gutter-x: 18px !important;
+  }
+  .gy-lg-18,
+  .g-lg-18 {
+    --bs-gutter-y: 18px !important;
+  }
+  .gx-lg-19,
+  .g-lg-19 {
+    --bs-gutter-x: 19px !important;
+  }
+  .gy-lg-19,
+  .g-lg-19 {
+    --bs-gutter-y: 19px !important;
+  }
+  .gx-lg-20,
+  .g-lg-20 {
+    --bs-gutter-x: 20px !important;
+  }
+  .gy-lg-20,
+  .g-lg-20 {
+    --bs-gutter-y: 20px !important;
+  }
+  .gx-lg-22,
+  .g-lg-22 {
+    --bs-gutter-x: 22px !important;
+  }
+  .gy-lg-22,
+  .g-lg-22 {
+    --bs-gutter-y: 22px !important;
+  }
+  .gx-lg-25,
+  .g-lg-25 {
+    --bs-gutter-x: 25px !important;
+  }
+  .gy-lg-25,
+  .g-lg-25 {
+    --bs-gutter-y: 25px !important;
+  }
+  .gx-lg-28,
+  .g-lg-28 {
+    --bs-gutter-x: 28px !important;
+  }
+  .gy-lg-28,
+  .g-lg-28 {
+    --bs-gutter-y: 28px !important;
+  }
+  .gx-lg-30,
+  .g-lg-30 {
+    --bs-gutter-x: 30px !important;
+  }
+  .gy-lg-30,
+  .g-lg-30 {
+    --bs-gutter-y: 30px !important;
+  }
+  .gx-lg-31,
+  .g-lg-31 {
+    --bs-gutter-x: 31px !important;
+  }
+  .gy-lg-31,
+  .g-lg-31 {
+    --bs-gutter-y: 31px !important;
+  }
+  .gx-lg-32,
+  .g-lg-32 {
+    --bs-gutter-x: 32px !important;
+  }
+  .gy-lg-32,
+  .g-lg-32 {
+    --bs-gutter-y: 32px !important;
+  }
+  .gx-lg-36,
+  .g-lg-36 {
+    --bs-gutter-x: 36px !important;
+  }
+  .gy-lg-36,
+  .g-lg-36 {
+    --bs-gutter-y: 36px !important;
+  }
+  .gx-lg-40,
+  .g-lg-40 {
+    --bs-gutter-x: 40px !important;
+  }
+  .gy-lg-40,
+  .g-lg-40 {
+    --bs-gutter-y: 40px !important;
+  }
+}
+.base-hr {
+  max-width: 307px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.top-0 {
+  top: 0;
+}
+.right-0 {
+  right: 0;
+}
+.right-8 {
+  right: 8px;
+}
+.right-16 {
+  right: 16px;
+}
+.bottom-0 {
+  bottom: 0;
+}
+.left-0 {
+  left: 0;
+}
+.top-half {
+  top: 50%;
+}
+.translateYCenter {
+  transform: translateY(-50%);
+}
+.icon-48 {
+  width: 48px;
+  height: 48px;
+}
+.object-fit-cover {
+  object-fit: cover;
+}
+.object-fit-contain {
+  object-fit: contain;
+}
+.btn.btn-primary {
+  color: $white;
+  background-color: #007bff;
+  border-color: #007bff;
+  &:hover {
+    color: $white;
+  }
+}
+
+.btn.btn-secondary {
+  color: $white;
+  background-color: $raven;
+  border-color: $raven;
+}
+
+.help-block {
+  position: absolute;
+  left: 2px;
+  bottom: -18px;
+  font-size: 12px;
+  color: $error-validation;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  pointer-events: auto !important;
+}
+
+.input-mask {
+  label {
+    color: $gray-text-100;
+    margin-bottom: 5px;
+  }
+  input {
+    width: 100%;
+    background: $ghost-white;
+    color: $raven;
+    height: 44px;
+    border: none;
+    &:focus,
+    &:focus-visible {
+      border-color: none;
+      outline: none;
+    }
+  }
+}
+
+.bank-logo-wrapper {
+  width: 40px;
+  height: 40px;
+  background-color: $white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 2px 4px rgba($mediumGray, 0.25);
+  overflow: hidden;
+  img {
+    max-width: 100%;
+    max-height: 100%;
+  }
+}
+
+.avatar-image {
+  width: 42px;
+  height: 42px;
+  border-radius: 100%;
+  object-fit: cover;
+}
+
+.border-style-solid {
+  border-style: solid;
+}
+
+.icon-32-wraper {
+  svg {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+.box {
+  &-64 {
+    width: 64px;
+    height: 64px;
+  }
+}
+.icon-primty-wraper {
+  svg {
+    fill: $primary;
+    path {
+      fill: $primary;
+    }
+  }
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.eye-icon {
+  position: relative;
+  &.eyeHide {
+    &::before {
+      content: "";
+      position: absolute;
+      width: 22px;
+      height: 2px;
+      background-color: #77869e;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(45deg);
+      margin-top: 1.5px;
+      box-shadow: 0 0 0 1px #fff;
+    }
+  }
+}
+
+.base-new-small-card {
+  max-width: $base-new-small-card; //458px
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+
+  // @media (max-width: 1439px) {
+  //   max-width: 420px;
+  // }
+
+  // @media (max-width: 1023px) {
+  //   max-width: 320px;
+  // }
+
+  @media (max-width: 767px) {
+    max-width: 420px;
+  }
+
+  @media (max-width: 479px) {
+    max-width: 320px;
+  }
+}

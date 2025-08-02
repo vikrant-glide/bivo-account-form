@@ -1,0 +1,291 @@
+.text {
+  &-gray {
+    color: $gray;
+  }
+}
+
+.line-break {
+  &-anywhere {
+    line-break: anywhere;
+  }
+}
+
+.line-height-1 {
+  line-height: 1;
+}
+
+.HEADING_2R_20 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 20px;
+  line-height: 1.4; // 28px;
+  letter-spacing: 0.270833px;
+}
+
+.HEADING_3M_18 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.388888888888; //25px;
+}
+
+.HEADING_2L_18 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  letter-spacing: 0.4px;
+}
+
+.HEADING_B_18 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 0.3px;
+}
+
+.PARAGRAPH_2R_12 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 12px;
+  line-height: 1.5; // 18px;
+  letter-spacing: 0.1px;
+}
+
+.HEADING_2M_20 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.8; // 36px;
+  letter-spacing: 0.270833px;
+}
+
+.HEADING_2L_20 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.8; // 36px;
+  letter-spacing: 0.270833px;
+}
+
+.PARAGRAPH_2L_12 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 1.5; // 18px;
+  letter-spacing: 0.1px;
+}
+
+.PARAGRAPH_1R_16 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 1.5; // 24px;
+  letter-spacing: 0.4px;
+}
+
+.PARAGRAPH_1M_16 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.375; // 22px;
+  letter-spacing: 0.4px;
+}
+
+.PARAGRAPH_1R_18 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 1.5; // 24px;
+  letter-spacing: 0.4px;
+}
+
+.PARAGRAPH_1M_18 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.375; // 22px;
+  letter-spacing: 0.4px;
+}
+
+.HEADING_1R_24 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 24px;
+  line-height: 1.666666666666; //40px;
+  letter-spacing: 0.3px;
+}
+
+.HEADING_3R_18 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 1.166666666666; //21px;
+}
+
+.PARAGRAPH_2M_20 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.5; // 18px;
+  letter-spacing: 0.4px;
+}
+
+.PARAGRAPH_2M_12 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.5; // 18px;
+  letter-spacing: 0.4px;
+}
+
+.PARAGRAPH_R_14 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px; // 19px;
+  letter-spacing: 0.4px;
+}
+
+.PARAGRAPH_1SB_16 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.1875; // 19px;
+  letter-spacing: 0.4px;
+}
+
+.LINK_R_18 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 1.166666666666; // 21px;
+  text-decoration-line: underline;
+}
+
+.HEADING_1M_24 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.66;
+  letter-spacing: 0.3px;
+}
+
+.AMOUNT_r_48 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 48px;
+  // line-height: 0.833333333333; //40px;
+  text-align: center;
+  letter-spacing: 0.3px;
+  line-height: 1.6666666667;
+}
+
+.PPARAGRAPH_2L_12 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 12px;
+  line-height: 1.5; // 18px;
+}
+
+.AMOUNT_B_48 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 1.875; // 57px;
+  letter-spacing: 0.270833px;
+}
+
+.HEADING_2M_14 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.375; // 22px;
+  letter-spacing: 0.4px;
+}
+
+.PARAGRAPH_1SB_22 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 32px;
+  letter-spacing: 0.271px;
+}
+
+.HEADING_2M_22 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 30px;
+  letter-spacing: 0.4px;
+}
+
+.HEADING_1M_22 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 30px;
+  letter-spacing: 0.4px;
+}
+
+.HEADING_B_24 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.66;
+  letter-spacing: 0.3px;
+}
+
+.HEADING_2L_26 {
+  font-family: SF Pro Text;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 18px;
+  letter-spacing: 0.1px;
+}
+
+.P1M-SF-Medium-16 {
+  font-family: SF Pro Text;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.375; //22px;
+  letter-spacing: 0.4px;
+}
+.P1R-SF-Regular-14 {
+  font-family: SF Pro Text;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: .4px;
+}

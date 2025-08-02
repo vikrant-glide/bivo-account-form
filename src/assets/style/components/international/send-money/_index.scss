@@ -1,0 +1,182 @@
+.select-country {
+  .dropdown-toggle {
+    background: $white;
+    border: 1px solid $lightGray;
+    border-radius: 8px;
+    padding: 8px 14px;
+    height: 100%;
+  }
+
+  .dropdown-menu {
+    border-radius: 8px;
+    background-color: $white;
+  }
+}
+
+.select-country-auto {
+  margin-bottom: 0px !important;
+  min-width: 54px !important;
+  max-width: fit-content !important;
+}
+
+.borderd-bivo-select {
+  .dropdown-toggle {
+    background: $white;
+    border: 1px solid $lightGray;
+    border-radius: 8px;
+    padding: 8px 14px;
+    height: 44px;
+  }
+
+  .dropdown-menu {
+    border-radius: 8px;
+    background-color: $white;
+  }
+}
+
+.select-country-recipient {
+  width: 100%;
+
+  .dropdown-toggle {
+    background: $white;
+    border: none;
+    padding: 8px;
+    // height: 44px;
+  }
+
+  .dropdown-menu {
+    border-radius: 8px;
+    background-color: $white;
+  }
+}
+
+.remittance-select-country {
+  .dropdown-toggle {
+    background: $white;
+    // height: 100%;
+  }
+
+  .dropdown-menu {
+    background-color: $white;
+    width: fit-content;
+
+    .dropdown-item:active {
+      background-color: #d3d3d3;
+    }
+  }
+
+  .btn-select-input::before {
+    right: 4px;
+  }
+}
+
+.show-option-country-wrapper {
+  position: absolute;
+  display: block;
+  z-index: 1000;
+  border-radius: 8px;
+  background-color: #ffffff;
+  max-height: 203px;
+  overflow: auto;
+  box-shadow: 0 1px 2px 0px rgba(0, 0, 0, 0.27);
+  padding: 0;
+  width: calc(100% - 60px);
+  min-width: initial;
+  border: 0;
+  margin-top: 4px;
+
+  .country-list:hover {
+    background-color: #e9ecef;
+  }
+
+  .country-list:active {
+    background-color: #478df7;
+  }
+
+  @media (max-width: $break-l) {
+    width: 100%;
+  }
+}
+
+.phone-country {
+  background: $white;
+  border: 1px solid $lightGray;
+  border-radius: 8px;
+  padding: 8px 14px;
+  height: 44px;
+}
+
+.send-amount {
+  padding: 14px 20px 10px;
+  border: 1px solid $lightGray;
+  border-radius: 15px;
+  align-items: center;
+  margin: 0 -2px;
+
+  .form-group {
+    margin: 0;
+  }
+
+  .form-control {
+    background: $white;
+    color: $text;
+    height: fit-content;
+    padding: 0;
+    font-size: 20px;
+    font-weight: 600;
+    height: 36px;
+  }
+}
+
+.income-tax {
+  border: 1px solid $lightGray;
+  align-items: center;
+  border-radius: 8px;
+  margin: 0 -2px;
+
+  .form-group {
+    margin: 0;
+  }
+
+  .form-control {
+    background: $white;
+    color: $text;
+    height: fit-content;
+    height: 36px;
+    border: 1px solid $lightGray !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    padding: 2px !important;
+    border: 1px solid #E3E5E9 !important;
+    height: 30px !important;
+    color: #77869e;
+  }
+}
+
+.edit-payee-country {
+  padding: 4px 14px 3px !important;
+}
+
+.divider-vertical {
+  border: 1px solid $lightGray;
+  height: 50px;
+  margin-right: 20px;
+
+  @media (max-width: 576px) {
+    margin-right: 10px;
+  }
+}
+
+.form-check {
+  margin-bottom: 0;
+
+  .form-check-label {
+    font-family: SF Pro Text;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.375;
+    letter-spacing: 0.4px;
+    margin-bottom: -6px;
+  }
+}

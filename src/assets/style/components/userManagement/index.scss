@@ -1,0 +1,369 @@
+.view-profile {
+  cursor: pointer;
+  border-bottom: 1px solid #000;
+  width: fit-content;
+}
+
+.add-user-modal {
+  .modal-dialog {
+    max-width: 458px;
+
+    .modal-content {
+      .modal-body {
+        padding: 30px;
+      }
+    }
+  }
+}
+
+.add-user-modal-new {
+  .modal-dialog {
+    max-width: 600px;
+
+    .modal-content {
+      .modal-body {
+        padding: 30px;
+      }
+    }
+  }
+}
+
+.manage-allocation-dialog {
+  .modal-dialog {
+    max-width: 750px;
+
+    .modal-content {
+      .modal-body {
+        padding: 30px;
+      }
+    }
+  }
+}
+
+.money-market-fund {
+  .modal-dialog {
+    max-width: 658px;
+
+    .modal-content {
+      .modal-body {
+        padding: 30px;
+      }
+    }
+  }
+}
+
+.add-file-wrapper {
+  width: 100%;
+  height: 170px;
+  background-color: $ghost-white;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+}
+
+.search-part {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: #d9d9d9;
+}
+
+.invite-user-drop-down {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 160px;
+  height: 40px;
+}
+
+.permission-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e3e5e9;
+  padding-bottom: 8px;
+}
+
+.user-info {
+  padding: 0px;
+
+  &::after {
+    display: none;
+  }
+}
+
+.link-tab-single {
+  width: 100%;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #f8f8fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  // font-weight: 600;
+
+  &.active {
+    color: #478df7;
+    border-color: #478df7;
+  }
+}
+
+.round-box {
+  border: 1px solid #0000004a !important;
+  border-radius: 12px;
+  padding: 12px;
+
+  &.active {
+    border-color: #478df7 !important;
+  }
+}
+
+.link-tab-round {
+  gap: 50px !important;
+}
+
+.mui-date-picker-bill {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 18px;
+
+  @media (max-width: $md) {
+    max-width: 420px;
+  }
+
+  label {
+    display: block;
+    font-family: SF Pro Text;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.1px;
+    color: #77869e;
+    margin-bottom: 5px;
+    // @media (max-width: $break-l) {
+    //   font-size: 12px;
+    //   line-height: 18px;
+    // }
+  }
+
+  svg {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+  }
+
+  .MuiFormControl-root {
+    display: block;
+  }
+
+  .MuiInputBase-root {
+    display: block;
+
+    &::before,
+    &::after {
+      display: none;
+    }
+  }
+
+  .MuiInputBase-input {
+    height: 44px;
+    background: $ghost-white;
+    border-radius: 3px;
+    padding: 0 20px;
+    // color: $gray;
+    box-sizing: border-box;
+
+    @media (max-width: $md) {
+      padding: 0 15px;
+    }
+  }
+
+  .base-btn {
+    max-width: 100%;
+  }
+}
+
+.pending-notification {
+  background-color: #fdeed9;
+  padding: 10px 8px;
+  color: #bd7238;
+  width: 75px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+.info-success {
+  background-color: #bceeca;
+  color: #71a980;
+  padding: 6px 10px;
+  border-radius: 5px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+}
+
+.business-points-wrapper {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.business-points {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 20px;
+}
+
+.business-points::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: -1px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #478df7;
+  z-index: 1;
+}
+
+.business-points:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 17px;
+  left: 4px;
+  height: calc(100% + 10px);
+  width: 2px;
+  background-color: #478df7;
+}
+
+.pending-text {
+  color: #bd7238;
+}
+
+.completed-text {
+  color: #31924c;
+}
+
+.info-button {
+  color: $gray;
+  border-color: $gray;
+}
+
+.date-picker-business {
+  .position-relative {
+    display: flex;
+    align-items: center;
+    background-color: #F8F8FA;
+    margin: 0px;
+    border-radius: 3px;
+
+    .MuiFormControl-root .MuiInputBase-root .MuiInputBase-input {
+      // color: #042c5c;
+      font-family: SF Pro Text;
+      font-size: 16px;
+      font-weight: 500;
+      background-color: #F8F8FA;
+      opacity: 1;
+    }
+  }
+
+  .MuiFormControl-root {
+    margin: 9px 9px 6px 9px;
+    width: calc(100% - 60px);
+    border-bottom: 0px !important;
+
+    .MuiInput-underline:hover:not(.Mui-disabled):before {
+      border-bottom: 0px;
+    }
+
+    .MuiInput-underline::before {
+      border-bottom: 0px;
+    }
+  }
+
+}
+
+// .date-input::placeholder {
+//   font-family: SF Pro Text !important;
+//   font-size: 16px !important;
+//   font-weight: 500 !important;
+// }
+
+.search-input {
+  height: 36px !important;
+}
+
+.selected-option-check {
+  gap: 12px;
+  padding: 7px 12px;
+  border: 1px solid #B0CFFF;
+  border-radius: 5px;
+  background-color: #E9F3FF;
+  cursor: pointer;
+  color: #478DF7;
+  position: relative;
+}
+
+.select-option-check {
+  gap: 12px;
+  padding: 7px 12px;
+  border: 1px solid #E9E9E9;
+  border-radius: 5px;
+  background-color: #F8F8F8;
+  cursor: pointer;
+  color: #77869E;
+}
+
+.selected-icon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(40%, -45%);
+}
+
+.check-box-white {
+  .bivo-check-box {
+    .check-wrapper {
+      background-color: #fff;
+    }
+  }
+}
+
+.edit-beni-per {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 3px;
+  cursor: pointer;
+  background-color: #F8F8FA;
+  margin-top: 22px;
+}
+
+@media (max-width: $break-l) {
+  .user-management {
+    max-width: $base-small-card;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+  }
+}
+
+@media (max-width: 450px) {
+  .search-and-invite {
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .invite-user-drop-down {
+    width: 100%;
+  }
+}

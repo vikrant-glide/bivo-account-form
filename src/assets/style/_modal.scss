@@ -1,0 +1,84 @@
+.policies-modal {
+  .modal-body {
+    padding-left: 0;
+    padding-right: 0;
+
+    .content {
+      padding: 8px 30px;
+      max-height: calc(100vh - 150px);
+      overflow: auto;
+
+      &::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+        display: none;
+      }
+    }
+  }
+
+  h1 {
+    @media (max-width: $xxl) {
+      font-size: 36px;
+    }
+
+    @media (max-width: $xl) {
+      font-size: 32px;
+    }
+  }
+
+  h2 {
+    @media (max-width: $xxl) {
+      font-size: 28px;
+    }
+
+    @media (max-width: $xl) {
+      font-size: 24px;
+    }
+  }
+
+  p {
+    @media (max-width: $xxl) {
+      font-size: 14px;
+    }
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 6px;
+  right: 12px;
+  background: transparent;
+  border: 0;
+  font-size: 26px;
+  line-height: 1;
+  padding: 0;
+  z-index: 99;
+  outline: none !important;
+}
+
+.theme-modal {
+  .modal-content {
+    border: 0;
+    border-radius: 20px;
+  }
+}
+
+.IFrameLinkModal {
+  iframe {
+    width: 100%;
+    min-height: calc(100vh - 100px);
+  }
+}
+
+.only-access-teen {
+  .modal-dialog {
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+
+    @media (max-width: 400px) {
+      margin-left: 45px;
+      margin-right: 45px;
+    }
+  }
+}

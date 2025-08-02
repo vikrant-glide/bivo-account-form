@@ -1,0 +1,39 @@
+.request-payment-confirm-wrapper {
+  .line-divide {
+    border-left: 1px solid #77869E;
+    height: 14px;
+    margin: 0 14px;
+  }
+
+  .active-icon-part {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: #46D76F;
+    margin-right: 5px
+  }
+
+  .expire-notification {
+    border: 1px solid #478DF7;
+    border-radius: 10px;
+    background-color: #478df71a;
+  }
+}
+
+.request-details-wrapper {
+  .account-short-part {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: rgba(71, 141, 247, 0.10);
+    color: #478DF7;
+    font-family: SF Pro Text;
+    font-size: 32px;
+    font-weight: 600;
+    font-style: normal;
+    line-height: 33px;
+  }
+}
