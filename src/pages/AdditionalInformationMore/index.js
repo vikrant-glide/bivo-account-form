@@ -89,7 +89,7 @@ export default function AdditionalInformationMore() {
   };
 
   const isButtonDisabled = () => {
-    if (vision.length >= 15 && !!sourceOfFund) {
+    if (vision?.length >= 15 && !!sourceOfFund) {
       return false;
     }
     return true;

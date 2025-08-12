@@ -191,7 +191,8 @@ export default function BeneficialOwners() {
   console.log(country, 'country')
   const onSubmit = async () => {
     let payload = {
-      ...(isEdit && { identifier: info?.identifier }), // Include only if isEdit is true
+      // ...(isEdit && { identifier: info?.identifier }), // Include only if isEdit is true
+      identifier: isEdit ? info?.identifier : Math.random(),
       title: title,
       firstName: firstName,
       lastName: lastName,
@@ -221,10 +222,28 @@ export default function BeneficialOwners() {
     //     ...payload
     //   }
     // }))
-    dispatch(setFormData({
-      owners: [...(formData?.owners || []), payload]
-    }));
+    // dispatch(setFormData({
+    //   owners: [...(formData?.owners || []), payload]
+    // }));
     // navigate("/leadership-details")
+
+    const currentOwners = formData?.owners || [];
+
+    let updatedOwners;
+
+    if (isEdit) {
+      // Update existing owner
+      updatedOwners = currentOwners.map(owner =>
+        owner.identifier === info?.identifier ? payload : owner
+      );
+    } else {
+      // Add new owner
+      updatedOwners = [...currentOwners, payload];
+    }
+
+    dispatch(setFormData({
+      owners: updatedOwners
+    }));
 
     navigate("/executive-details")
 

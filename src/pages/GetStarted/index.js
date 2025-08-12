@@ -13,7 +13,7 @@ import {
   validateWebSite,
 } from "../../util/index";
 import { useDispatch } from "react-redux";
-import { setFormData } from "../../bivo-microservice/domain/account/create-bu-account";
+import { resetFormData, setFormData } from "../../bivo-microservice/domain/account/create-bu-account";
 
 export default function GetStarted() {
   const { navigate } = useReactNavigator();
@@ -61,6 +61,10 @@ export default function GetStarted() {
   //     callGetProspectInfo(prospectId);
   //   }
   // }, []);
+useEffect(()=>{
+dispatch(resetFormData())
+},[])
+
 
   useEffect(() => {
     if (formData) {

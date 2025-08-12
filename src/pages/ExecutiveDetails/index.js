@@ -66,10 +66,16 @@ export default function ExecutiveDetails() {
     // }
   };
 
-  const getTotalCount = () =>
-    businessOwnerList.reduce((accumulator, object) => {
-      return accumulator + object.ownershipPercentage;
-    }, 0);
+  // const getTotalCount = () =>
+  //   businessOwnerList.reduce((accumulator, object) => {
+  //     console.log("🚀 ~ getTotalCount ~ accumulator:", accumulator,object)
+  //     return accumulator + object.ownershipPercentage;
+  //   }, 0);
+
+  const getTotalCount=() => businessOwnerList.reduce((sum, owner) => {
+    const percent = parseFloat(owner.ownershipPercentage) || 0;
+    return sum + percent;
+  }, 0);
 
   useEffect(() => {
     if (showError) {
@@ -193,7 +199,7 @@ export default function ExecutiveDetails() {
                     variant="outline-primary"
                     onClick={() => {
                       const count = getTotalCount();
-                      if (count > 100) {
+                      if (count >= 100) {
                         setShowError(true);
                       } else {
                         updateParams({ isAddAdditional: true });
